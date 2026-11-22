@@ -1,6 +1,6 @@
 # Resolve AAC Bridge (Complete Master Source)
 
-AAC import/playback and export for DaVinci Resolve Studio on Linux x86-64.
+AAC import/playback and export for DaVinci Resolve Studio on Linux x86-64. Tested working on 21.2.6
 
 **About this repository:**
 This is a unified master repository created to fix missing upstream source code. The original `dvcp-aac` project and its `resolve-21.1.1` branch were missing the `aac_encoder.cpp` source file, making it impossible to apply the official `encoder-esds.patch`. This repository merges the working encoder source code with the updated 21.1.1/21.2.x decoder signatures.
